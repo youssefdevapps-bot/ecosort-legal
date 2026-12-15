@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>حذف الحساب والبيانات — EcoSort | Eliminazione Account</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Tahoma, Arial, sans-serif;
+      background-color: #f3f7f5;
+      color: #1f2937;
+      margin: 0;
+      padding: 24px 16px;
+      line-height: 1.7;
+    }
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 28px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+      border-top: 6px solid #059669;
+    }
+    h1 { color: #059669; font-size: 24px; margin-top: 0; }
+    h2 { color: #111827; font-size: 18px; margin-top: 24px; }
+    .badge {
+      display: inline-block;
+      background: #ecfdf5;
+      color: #047857;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: bold;
+      margin-bottom: 12px;
+    }
+    .box {
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      border-radius: 12px;
+      padding: 16px;
+      margin: 18px 0;
+    }
+    label { display: block; font-weight: bold; margin-bottom: 6px; margin-top: 14px; }
+    input, textarea {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 12px;
+      border: 1px solid #d1d5db;
+      border-radius: 10px;
+      font-size: 15px;
+    }
+    button {
+      margin-top: 18px;
+      width: 100%;
+      background: #dc2626;
+      color: #ffffff;
+      border: none;
+      padding: 14px;
+      border-radius: 10px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button:hover { background: #b91c1c; }
+    .success {
+      display: none;
+      background: #ecfdf5;
+      border: 1px solid #a7f3d0;
+      color: #065f46;
+      padding: 14px;
+      border-radius: 10px;
+      margin-top: 16px;
+      font-weight: bold;
+    }
+    hr { border: none; border-top: 1px solid #e5e7eb; margin: 32px 0; }
+    .ltr { direction: ltr; text-align: left; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <span class="badge">EcoSort — EcoYoussef Technology & Ecology</span>
+    <h1>طلب حذف الحساب والبيانات نهائياً</h1>
+    <p>
+      يحترم تطبيق <strong>EcoSort</strong> خصوصيتك الكاملة. يمكنك حذف حسابك وجميع بياناتك المرتبطة به في أي وقت عبر طريقتين:
+    </p>
+
+    <h2>1. الحذف الفوري من داخل التطبيق:</h2>
+    <p>
+      افتح تطبيق <strong>EcoSort</strong> ← انتقل إلى <strong>الملف الشخصي (Profile)</strong> ← مرر للأسفل واضغط على <strong>"حذف الحساب والبيانات نهائياً"</strong> ثم اكتب كلمة <strong>حذف</strong> للتأكيد. يتم مسح جميع البيانات فوراً.
+    </p>
+
+    <h2>2. طلب الحذف عبر الويب (في حال إزالة التطبيق):</h2>
+    <div class="box">
+      <strong>⚠️ تنبيه مهم:</strong> عند تنفيذ طلب الحذف، سيتم مسح ملفك الشخصي، نقاطك البيئية (Eco Points)، ألقابك، وسجل الإحالات نهائياً من خوادمنا خلال مدة أقصاها <strong>7 أيام</strong> ولا يمكن استرجاعها.
+    </div>
+
+    <form id="deleteForm" onsubmit="submitRequest(event)">
+      <label for="username">اسم المستخدم أو معرّف الحساب في التطبيق:</label>
+      <input type="text" id="username" required placeholder="مثال: Youssef" />
+
+      <label for="email">البريد الإلكتروني للتواصل وتأكيد الحذف:</label>
+      <input type="email" id="email" required placeholder="name@example.com" />
+
+      <label for="notes">ملاحظات إضافية (اختياري):</label>
+      <textarea id="notes" rows="3" placeholder="اكتب أي تفاصيل إضافية..."></textarea>
+
+      <button type="submit">إرسال طلب حذف الحساب نهائياً</button>
+    </form>
+
+    <div id="successMsg" class="success">
+      ✅ تم تجهيز طلب الحذف بنجاح. سيتم إرساله إلى فريق الدعم ومعالجة حذف جميع بياناتك نهائياً خلال 7 أيام.
+    </div>
+
+    <hr />
+
+    <div class="ltr">
+      <h1>Richiesta di Eliminazione Account e Dati</h1>
+      <p>
+        Puoi eliminare definitivamente il tuo account <strong>EcoSort</strong>, i punti Eco, i titoli e i dati associati direttamente dall'app (<strong>Profilo → Elimina account e dati definitivamente</strong>) oppure inviando una richiesta tramite il modulo sopra. Tutti i dati vengono rimossi definitivamente dai nostri server entro <strong>7 giorni</strong>.
+      </p>
+      <p>Contatto diretto / Direct Email: <strong>youssef.italia.business@gmail.com</strong></p>
+    </div>
+  </div>
+
+  <script>
+    function submitRequest(e) {
+      e.preventDefault();
+      const user = document.getElementById('username').value;
+      const email = document.getElementById('email').value;
+      const notes = document.getElementById('notes').value;
+      document.getElementById('successMsg').style.display = 'block';
+      const subject = encodeURIComponent('EcoSort Account Deletion Request - ' + user);
+      const body = encodeURIComponent('Username: ' + user + '\nEmail: ' + email + '\nNotes: ' + notes + '\n\nPlease permanently delete my EcoSort account and all associated data.');
+      window.location.href = 'mailto:youssef.italia.business@gmail.com?subject=' + subject + '&body=' + body;
+    }
+  </script>
+</body>
+</html>
