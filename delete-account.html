@@ -1,139 +1,202 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="ar">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>حذف الحساب والبيانات — EcoSort | Eliminazione Account</title>
+  <title>حذف الحساب والبيانات - EcoSort | Eliminazione Account</title>
   <style>
+    * { box-sizing: border-box; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Tahoma, Arial, sans-serif;
-      background-color: #f3f7f5;
-      color: #1f2937;
       margin: 0;
       padding: 24px 16px;
-      line-height: 1.7;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: #f4f8f5;
+      color: #1f2937;
+      line-height: 1.75;
     }
     .container {
-      max-width: 680px;
+      max-width: 820px;
       margin: 0 auto;
       background: #ffffff;
       border-radius: 16px;
-      padding: 28px;
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
-      border-top: 6px solid #059669;
+      padding: 28px 24px;
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+      border-top: 6px solid #1b7f4b;
     }
-    h1 { color: #059669; font-size: 24px; margin-top: 0; }
-    h2 { color: #111827; font-size: 18px; margin-top: 24px; }
+    h1 {
+      margin: 0 0 8px;
+      color: #145c36;
+      font-size: 1.7rem;
+    }
+    h2 {
+      margin: 26px 0 10px;
+      color: #1b7f4b;
+      font-size: 1.2rem;
+      border-bottom: 1px solid #e5efe8;
+      padding-bottom: 4px;
+    }
+    .meta {
+      color: #4b5563;
+      font-size: 0.95rem;
+      margin-bottom: 18px;
+    }
     .badge {
       display: inline-block;
-      background: #ecfdf5;
-      color: #047857;
-      padding: 4px 12px;
+      background: #e7f6ee;
+      color: #145c36;
+      padding: 6px 12px;
       border-radius: 999px;
-      font-size: 13px;
-      font-weight: bold;
-      margin-bottom: 12px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      margin-bottom: 14px;
     }
     .box {
-      background: #fef2f2;
-      border: 1px solid #fecaca;
+      background: #f0f9f4;
+      border: 1px solid #cce7d8;
       border-radius: 12px;
-      padding: 16px;
-      margin: 18px 0;
+      padding: 14px 18px;
+      margin: 14px 0;
     }
-    label { display: block; font-weight: bold; margin-bottom: 6px; margin-top: 14px; }
-    input, textarea {
-      width: 100%;
-      box-sizing: border-box;
-      padding: 12px;
-      border: 1px solid #d1d5db;
-      border-radius: 10px;
-      font-size: 15px;
+    ul, ol { padding-inline-start: 22px; }
+    li { margin-bottom: 6px; }
+    a { color: #1b7f4b; word-break: break-word; }
+    hr {
+      border: 0;
+      border-top: 2px dashed #d1e3d8;
+      margin: 36px 0;
     }
-    button {
-      margin-top: 18px;
-      width: 100%;
-      background: #dc2626;
-      color: #ffffff;
-      border: none;
-      padding: 14px;
-      border-radius: 10px;
-      font-size: 16px;
-      font-weight: bold;
-      cursor: pointer;
+    .lang-ar { direction: rtl; text-align: right; }
+    .lang-it { direction: ltr; text-align: left; }
+    footer {
+      margin-top: 28px;
+      font-size: 0.9rem;
+      color: #6b7280;
+      text-align: center;
     }
-    button:hover { background: #b91c1c; }
-    .success {
-      display: none;
-      background: #ecfdf5;
-      border: 1px solid #a7f3d0;
-      color: #065f46;
-      padding: 14px;
-      border-radius: 10px;
-      margin-top: 16px;
-      font-weight: bold;
-    }
-    hr { border: none; border-top: 1px solid #e5e7eb; margin: 32px 0; }
-    .ltr { direction: ltr; text-align: left; }
   </style>
 </head>
 <body>
-  <div class="container">
-    <span class="badge">EcoSort — EcoYoussef Technology & Ecology</span>
-    <h1>طلب حذف الحساب والبيانات نهائياً</h1>
-    <p>
-      يحترم تطبيق <strong>EcoSort</strong> خصوصيتك الكاملة. يمكنك حذف حسابك وجميع بياناتك المرتبطة به في أي وقت عبر طريقتين:
-    </p>
+  <main class="container">
 
-    <h2>1. الحذف الفوري من داخل التطبيق:</h2>
-    <p>
-      افتح تطبيق <strong>EcoSort</strong> ← انتقل إلى <strong>الملف الشخصي (Profile)</strong> ← مرر للأسفل واضغط على <strong>"حذف الحساب والبيانات نهائياً"</strong> ثم اكتب كلمة <strong>حذف</strong> للتأكيد. يتم مسح جميع البيانات فوراً.
-    </p>
+    <!-- Arabic Section -->
+    <section class="lang-ar">
+      <div class="badge">EcoSort (v1.0) — حذف فوري للحساب والبيانات</div>
+      <h1>طلب حذف الحساب والبيانات لتطبيق EcoSort</h1>
+      <p class="meta">
+        <strong>المطوّر / العلامة:</strong> EcoYoussef &nbsp;|&nbsp;
+        <strong>معرّف الحزمة:</strong> <code>com.boubagra.ecosort</code><br />
+        <strong>تاريخ آخر تحديث:</strong> 19 ديسمبر 2026
+      </p>
 
-    <h2>2. طلب الحذف عبر الويب (في حال إزالة التطبيق):</h2>
-    <div class="box">
-      <strong>⚠️ تنبيه مهم:</strong> عند تنفيذ طلب الحذف، سيتم مسح ملفك الشخصي، نقاطك البيئية (Eco Points)، ألقابك، وسجل الإحالات نهائياً من خوادمنا خلال مدة أقصاها <strong>7 أيام</strong> ولا يمكن استرجاعها.
-    </div>
+      <p>
+        يستخدم تطبيق <strong>EcoSort</strong> نظام تسجيل دخول مجهول تلقائي (<strong>Firebase Anonymous Authentication</strong>)
+        دون طلب بريد إلكتروني أو كلمة مرور أو رقم هاتف. يمكنك حذف حسابك وبياناتك المرتبطة به في أي وقت باتباع إحدى الطريقتين التاليتين:
+      </p>
 
-    <form id="deleteForm" onsubmit="submitRequest(event)">
-      <label for="username">اسم المستخدم أو معرّف الحساب في التطبيق:</label>
-      <input type="text" id="username" required placeholder="مثال: Youssef" />
+      <h2>1. الطريقة الأسرع: الحذف المباشر من داخل التطبيق</h2>
+      <div class="box">
+        <ol>
+          <li>افتح تطبيق <strong>EcoSort</strong> على هاتفك وأنت متصل بالإنترنت.</li>
+          <li>انتقل إلى تبويب <strong>الملف الشخصي</strong> من الشريط السفلي.</li>
+          <li>اختر خيار <strong>حذف الحساب</strong>.</li>
+          <li>أكّد عملية الحذف ليتم حذف الحساب والبيانات فوراً وبشكل نهائي.</li>
+        </ol>
+      </div>
 
-      <label for="email">البريد الإلكتروني للتواصل وتأكيد الحذف:</label>
-      <input type="email" id="email" required placeholder="name@example.com" />
+      <h2>2. إذا قمت بإلغاء تثبيت التطبيق: طلب الحذف عبر البريد الإلكتروني</h2>
+      <p>
+        إذا لم يعد التطبيق مثبّتاً على جهازك وتحتاج إلى طلب حذف سجل حسابك السحابي، يمكنك مراسلتنا على البريد الرسمي:
+        <br />
+        <a href="mailto:youssef.italia.business@gmail.com">youssef.italia.business@gmail.com</a>
+      </p>
+      <ul>
+        <li>اكتب في عنوان الرسالة: <strong>طلب حذف حساب EcoSort</strong>.</li>
+        <li>بما أن الحساب مجهول وغير مرتبط ببريد إلكتروني أو رقم هاتف، يُرجى ذكر أي معلومة تساعد في التعرّف على السجل (مثل <strong>اسم المستخدم المعروض</strong> أو <strong>رمز الدعوة</strong> إن كان لديك).</li>
+        <li>نرد على الطلبات وننفّذ الحذف عند التحقّق من السجل خلال مدة أقصاها <strong>30 يوماً</strong>.</li>
+      </ul>
 
-      <label for="notes">ملاحظات إضافية (اختياري):</label>
-      <textarea id="notes" rows="3" placeholder="اكتب أي تفاصيل إضافية..."></textarea>
+      <h2>3. البيانات التي يتم حذفها</h2>
+      <ul>
+        <li><strong>حساب الدخول المجهول</strong> والمعرّف التقني الفريد (<code>UID</code>) في Firebase Authentication.</li>
+        <li><strong>ملف المستخدم في Cloud Firestore</strong>: الاسم المعروض أو اسم المستخدم، البلدية (إن أُدخلت)، النقاط والعملات الافتراضية، عدد المسحات، السلسلة اليومية، العناصر الافتراضية المقتناة أو المفعّلة، رمز الدعوة وعدد الإحالات المؤهلة، وتاريخ الانضمام.</li>
+        <li><strong>سجل الإحالة</strong> المرتبط بمعرّف حسابك في مجموعة الإحالات.</li>
+        <li><strong>البيانات المحلية</strong> المحفوظة على جهازك عند الحذف من داخل التطبيق.</li>
+      </ul>
 
-      <button type="submit">إرسال طلب حذف الحساب نهائياً</button>
-    </form>
+      <h2>4. البيانات التي لا تُحذف أو تُحتفظ بها بشكل غير شخصي</h2>
+      <ul>
+        <li><strong>تصحيحات الباركود المجتمعية:</strong> تبقى مساهمات تصحيح المنتجات (رقم الباركود، اسم المنتج، فئة الفرز، وعدد الأصوات) ضمن قاعدة البيانات المشتركة لأنها لا تحتوي على معرّف شخصي ولا ترتبط بهويتك.</li>
+      </ul>
 
-    <div id="successMsg" class="success">
-      ✅ تم تجهيز طلب الحذف بنجاح. سيتم إرساله إلى فريق الدعم ومعالجة حذف جميع بياناتك نهائياً خلال 7 أيام.
-    </div>
+      <p>
+        للعودة إلى سياسة الخصوصية:
+        <a href="https://youssefdevapps-bot.github.io/ecosort-legal/privacy-policy.html">https://youssefdevapps-bot.github.io/ecosort-legal/privacy-policy.html</a>
+      </p>
+    </section>
 
     <hr />
 
-    <div class="ltr">
-      <h1>Richiesta di Eliminazione Account e Dati</h1>
-      <p>
-        Puoi eliminare definitivamente il tuo account <strong>EcoSort</strong>, i punti Eco, i titoli e i dati associati direttamente dall'app (<strong>Profilo → Elimina account e dati definitivamente</strong>) oppure inviando una richiesta tramite il modulo sopra. Tutti i dati vengono rimossi definitivamente dai nostri server entro <strong>7 giorni</strong>.
+    <!-- Italian Section -->
+    <section class="lang-it">
+      <div class="badge">EcoSort (v1.0) — Eliminazione immediata account e dati</div>
+      <h1>Richiesta di eliminazione account e dati di EcoSort</h1>
+      <p class="meta">
+        <strong>Sviluppatore / Brand:</strong> EcoYoussef &nbsp;|&nbsp;
+        <strong>Package ID:</strong> <code>com.boubagra.ecosort</code><br />
+        <strong>Ultimo aggiornamento:</strong> 19 dicembre 2026
       </p>
-      <p>Contatto diretto / Direct Email: <strong>youssef.italia.business@gmail.com</strong></p>
-    </div>
-  </div>
 
-  <script>
-    function submitRequest(e) {
-      e.preventDefault();
-      const user = document.getElementById('username').value;
-      const email = document.getElementById('email').value;
-      const notes = document.getElementById('notes').value;
-      document.getElementById('successMsg').style.display = 'block';
-      const subject = encodeURIComponent('EcoSort Account Deletion Request - ' + user);
-      const body = encodeURIComponent('Username: ' + user + '\nEmail: ' + email + '\nNotes: ' + notes + '\n\nPlease permanently delete my EcoSort account and all associated data.');
-      window.location.href = 'mailto:youssef.italia.business@gmail.com?subject=' + subject + '&body=' + body;
-    }
-  </script>
+      <p>
+        <strong>EcoSort</strong> utilizza un accesso anonimo automatico in background (<strong>Firebase Anonymous Authentication</strong>)
+        senza richiedere email, password o numero di telefono. Puoi eliminare il tuo account e i relativi dati in qualsiasi momento
+        in due modi:
+      </p>
+
+      <h2>1. Metodo rapido: eliminazione diretta dall'app</h2>
+      <div class="box">
+        <ol>
+          <li>Apri l'app <strong>EcoSort</strong> sul dispositivo con connessione Internet attiva.</li>
+          <li>Vai alla scheda <strong>Profilo</strong> nella barra di navigazione inferiore.</li>
+          <li>Seleziona l'opzione <strong>Elimina account</strong>.</li>
+          <li>Conferma l'operazione per eliminare subito e definitivamente l'account e i dati associati.</li>
+        </ol>
+      </div>
+
+      <h2>2. Se hai disinstallato l'app: richiesta via email</h2>
+      <p>
+        Se non hai più accesso all'app e desideri richiedere l'eliminazione del record cloud associato al tuo account,
+        scrivici al nostro indirizzo ufficiale:
+        <br />
+        <a href="mailto:youssef.italia.business@gmail.com">youssef.italia.business@gmail.com</a>
+      </p>
+      <ul>
+        <li>Oggetto dell'email: <strong>EcoSort - Eliminazione account</strong>.</li>
+        <li>Poiché gli account sono anonimi e non collegati a un'email o un numero di telefono, indica eventuali dettagli utili per individuare il profilo (come il <strong>nome visualizzato/username</strong> o il <strong>codice invito</strong>, se noto).</li>
+        <li>Elaboriamo le richieste verificate entro un massimo di <strong>30 giorni</strong>.</li>
+      </ul>
+
+      <h2>3. Dati che vengono eliminati</h2>
+      <ul>
+        <li><strong>Account anonimo</strong> e identificatore tecnico univoco (<code>UID</code>) in Firebase Authentication.</li>
+        <li><strong>Profilo utente in Cloud Firestore</strong>: nome visualizzato o username, eventuale comune, punti e monete virtuali, conteggio scansioni, serie giornaliera, oggetti virtuali sbloccati/equipaggiati, codice invito, conteggio referral idonei e data di creazione.</li>
+        <li><strong>Record di invito (referral)</strong> associato al tuo identificatore <code>UID</code>.</li>
+        <li><strong>Dati locali</strong> memorizzati sul dispositivo quando esegui l'eliminazione dall'app.</li>
+      </ul>
+
+      <h2>4. Dati anonimi non eliminati</h2>
+      <ul>
+        <li><strong>Correzioni codici a barre della community:</strong> i contributi relativi ai prodotti (codice a barre, nome del prodotto, categoria di riciclo e numero di voti) possono restare nella base dati comune in forma non personale, poiché non sono collegati alla tua identità.</li>
+      </ul>
+
+      <p>
+        Torna all'Informativa sulla Privacy:
+        <a href="https://youssefdevapps-bot.github.io/ecosort-legal/privacy-policy.html">https://youssefdevapps-bot.github.io/ecosort-legal/privacy-policy.html</a>
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 EcoYoussef &mdash; EcoSort
+    </footer>
+  </main>
 </body>
 </html>
