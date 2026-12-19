@@ -1,273 +1,220 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="ar">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>سياسة الخصوصية — EcoSort | Informativa sulla Privacy</title>
+  <title>سياسة الخصوصية - EcoSort | Informativa sulla Privacy</title>
   <style>
-    :root {
-      --primary: #059669;
-      --primary-dark: #047857;
-      --primary-soft: #ecfdf5;
-      --text: #1f2937;
-      --muted: #4b5563;
-      --bg: #f3f7f5;
-      --card: #ffffff;
-      --border: #e5e7eb;
-    }
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Tahoma, Arial, sans-serif;
-      background-color: var(--bg);
-      color: var(--text);
       margin: 0;
-      padding: 20px 14px 40px;
+      padding: 24px 16px;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: #f4f8f5;
+      color: #1f2937;
       line-height: 1.75;
     }
     .container {
-      max-width: 760px;
+      max-width: 820px;
       margin: 0 auto;
-      background: var(--card);
+      background: #ffffff;
       border-radius: 16px;
       padding: 28px 24px;
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
-      border-top: 6px solid var(--primary);
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+      border-top: 6px solid #1b7f4b;
     }
-    .top-bar {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 14px;
+    h1 {
+      margin: 0 0 8px;
+      color: #145c36;
+      font-size: 1.7rem;
+    }
+    h2 {
+      margin: 26px 0 10px;
+      color: #1b7f4b;
+      font-size: 1.2rem;
+      border-bottom: 1px solid #e5efe8;
+      padding-bottom: 4px;
+    }
+    .meta {
+      color: #4b5563;
+      font-size: 0.95rem;
+      margin-bottom: 18px;
     }
     .badge {
       display: inline-block;
-      background: var(--primary-soft);
-      color: var(--primary-dark);
-      padding: 5px 12px;
+      background: #e7f6ee;
+      color: #145c36;
+      padding: 6px 12px;
       border-radius: 999px;
-      font-size: 13px;
-      font-weight: 700;
-    }
-    .lang-btn {
-      display: inline-block;
-      background: #f3f4f6;
-      color: var(--text);
-      padding: 5px 12px;
-      border-radius: 999px;
-      font-size: 13px;
       font-weight: 600;
-      text-decoration: none;
-      border: 1px solid var(--border);
+      font-size: 0.92rem;
+      margin-bottom: 14px;
     }
-    .lang-btn:hover {
-      background: var(--primary-soft);
-      color: var(--primary-dark);
-      border-color: var(--primary);
-    }
-    h1 {
-      color: var(--primary);
-      font-size: 25px;
-      margin: 6px 0 6px;
-      line-height: 1.35;
-    }
-    h2 {
-      color: #111827;
-      font-size: 18px;
-      margin: 24px 0 8px;
-      padding-bottom: 4px;
-      border-bottom: 1px solid var(--border);
-    }
-    .meta {
-      color: var(--muted);
-      font-size: 14px;
-      margin: 0 0 16px;
-    }
-    .info-box {
-      background: #f9fafb;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 14px 16px;
-      margin: 14px 0 18px;
-      font-size: 15px;
-    }
-    .info-box p {
-      margin: 4px 0;
-    }
-    ul {
-      padding-right: 22px;
-      margin: 8px 0 14px;
-    }
-    li {
-      margin-bottom: 6px;
-    }
-    a {
-      color: var(--primary-dark);
-      font-weight: 600;
-      text-decoration: none;
-    }
-    a:hover {
-      text-decoration: underline;
-    }
+    ul { padding-inline-start: 22px; }
+    li { margin-bottom: 6px; }
+    a { color: #1b7f4b; word-break: break-word; }
     hr {
-      border: none;
-      border-top: 2px dashed var(--border);
+      border: 0;
+      border-top: 2px dashed #d1e3d8;
       margin: 36px 0;
     }
-    .ltr {
-      direction: ltr;
-      text-align: left;
-    }
-    .ltr ul {
-      padding-right: 0;
-      padding-left: 22px;
-    }
-    .footer {
+    .lang-ar { direction: rtl; text-align: right; }
+    .lang-it { direction: ltr; text-align: left; }
+    footer {
       margin-top: 28px;
-      padding-top: 14px;
-      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: #6b7280;
       text-align: center;
-      color: var(--muted);
-      font-size: 13px;
     }
   </style>
 </head>
 <body>
-  <div class="container">
-    <!-- ==================== ARABIC SECTION ==================== -->
-    <div id="arabic">
-      <div class="top-bar">
-        <span class="badge" dir="ltr">EcoSort — EcoYoussef Technology &amp; Ecology</span>
-        <a class="lang-btn" href="#italiano" dir="ltr">Versione Italiana ↓</a>
-      </div>
+  <main class="container">
 
-      <h1>سياسة الخصوصية</h1>
-      <p class="meta">آخر تحديث: 17 ديسمبر 2026</p>
-
-      <p>
-        توضح هذه السياسة كيفية جمع واستخدام وحماية البيانات الشخصية عند استخدام تطبيق <strong>EcoSort</strong> المطور من طرف <strong>EcoYoussef</strong>، والموجه للمستخدمين في إيطاليا والاتحاد الأوروبي للمساعدة في فرز النفايات المنزلية وتعلم المصطلحات البيئية.
+    <!-- Arabic Section -->
+    <section class="lang-ar">
+      <div class="badge">الإصدار الحالي (v1.0) مجاني بالكامل — بدون إعلانات وبدون مدفوعات</div>
+      <h1>سياسة الخصوصية لتطبيق EcoSort</h1>
+      <p class="meta">
+        <strong>المطوّر / العلامة:</strong> EcoYoussef &nbsp;|&nbsp;
+        <strong>معرّف الحزمة:</strong> <code>com.boubagra.ecosort</code><br />
+        <strong>تاريخ آخر تحديث:</strong> 19 ديسمبر 2026
       </p>
 
-      <div class="info-box">
-        <p><strong>المتحكم في البيانات:</strong> يوسف بوبقرة (<span dir="ltr">Youssef Boubagra</span>) — <span dir="ltr">San Paolo Bel Sito (Napoli)</span>، إيطاليا (<span dir="ltr">EcoYoussef</span>)</p>
-        <p><strong>البريد الإلكتروني الرسمي للخصوصية والتواصل:</strong> <a href="mailto:youssef.italia.business@gmail.com" dir="ltr">youssef.italia.business@gmail.com</a></p>
-      </div>
+      <p>
+        يُعدّ تطبيق <strong>EcoSort</strong> دليلاً مساعداً لفرز النفايات المنزلية في إيطاليا وفق إرشادات الفرز المعتمدة.
+        نلتزم باحترام خصوصيتك وتوضيح البيانات التي يتعامل معها التطبيق بدقة وبساطة.
+      </p>
 
-      <h2>1. البيانات التي نجمعها وكيفية استخدامها</h2>
+      <h2>1. المجانية وعدم وجود إعلانات أو مدفوعات</h2>
+      <p>
+        الإصدار الحالي <strong>(v1.0)</strong> من التطبيق <strong>مجاني بالكامل</strong>، ولا يحتوي على إعلانات
+        (مثل Google AdMob أو أي شبكات إعلانية خارجية)، ولا يتضمن أي مشتريات أو مدفوعات داخل التطبيق.
+      </p>
+
+      <h2>2. الكاميرا والمسح (باركود / OCR)</h2>
+      <p>
+        تُستخدم صلاحية الكاميرا فقط عندما تختار فتح الماسح لقراءة الباركود أو النصوص المطبوعة على العبوات.
+        تتم معالجة المسح محلياً على جهازك؛ ولا يقوم التطبيق بتصوير الأشخاص أو حفظ صور الكاميرا أو إرسالها إلى خوادمنا.
+      </p>
+
+      <h2>3. العمل بدون إنترنت والبيانات السحابية (Firebase)</h2>
+      <p>تعمل ميزات الفرز الأساسية والبحث والقراءة المحلية بدون الحاجة إلى اتصال بالإنترنت. عند الاتصال بالإنترنت، يستخدم التطبيق خدمات <strong>Google Firebase</strong> لتشغيل الميزات المجتمعية التالية:</p>
       <ul>
-        <li><strong>بيانات الملف الشخصي والتقدم:</strong> الاسم المستعار، النقاط البيئية، الألقاب ومستحضرات التخصيص، وسجل الدعوات المؤهلة لحفظ التقدم وعرض الترتيب في لوحة المتصدرين عبر <span dir="ltr">Firebase Firestore</span>.</li>
-        <li><strong>الكاميرا والمسح الضوئي:</strong> تُستخدم الكاميرا حصرياً لمسح رموز الباركود ورموز التدوير <span dir="ltr">CONAI</span> محلياً على جهازك باستخدام <span dir="ltr">Google ML Kit</span>. لا يتم حفظ أو تسجيل أو رفع أي صور أو فيديوهات شخصية إلى خوادمنا.</li>
-        <li><strong>تصحيحات الباركود المجتمعية:</strong> عند إرسالك تصحيحاً لتصنيف منتج، يتم حفظ رقم الباركود وفئة التدوير فقط دون بيانات شخصية لتحسين دقة التطبيق للجميع.</li>
-        <li><strong>المعرفات التقنية ومعرّف الإعلانات:</strong> قد تتم معالجة بيانات تقنية أساسية أو معرّفات إعلانية بواسطة خدمات الإعلانات والحماية الخاصة بشركة <span dir="ltr">Google</span> وفق خيارات الموافقة الخاصة بك.</li>
-        <li><strong>الجمهور المستهدف:</strong> التطبيق غير موجه للأطفال دون سن 13 عاماً، ولا نجمع عمداً أي بيانات شخصية من الأطفال.</li>
+        <li><strong>Firebase Anonymous Authentication:</strong> تسجيل دخول مجهول تلقائي في الخلفية لإنشاء معرّف تقني فريد (<code>UID</code>) لحسابك دون طلب بريد إلكتروني أو كلمة مرور أو رقم هاتف.</li>
+        <li><strong>Cloud Firestore:</strong> حفظ البيانات اللازمة للوحة المتصدرين وميزات التطبيق، وتشمل: المعرّف التقني (<code>UID</code>)، الاسم المعروض أو اسم المستخدم (اختياري)، اسم البلدية (إن أدخلته)، النقاط والعملات الافتراضية داخل التطبيق (دون قيمة مالية حقيقية)، عدد المسحات، السلسلة اليومية، العناصر الافتراضية المقتناة أو المفعّلة بنقاط التطبيق، رموز الدعوة وعدد الإحالات المؤهلة، وتاريخ الانضمام.</li>
+        <li><strong>تصحيحات الباركود المجتمعية:</strong> عند إرسال تصحيح أو تصويت على منتج، يُحفظ رقم الباركود واسم المنتج وفئة الفرز وعدد الأصوات وتاريخ التحديث لتحسين قاعدة البيانات لجميع المستخدمين.</li>
       </ul>
 
-      <h2>2. الأساس القانوني للمعالجة ومدة الاحتفاظ بالبيانات</h2>
-      <ul>
-        <li><strong>الأساس القانوني:</strong> نعتمد على تنفيذ الخدمة (إنشاء الملف الشخصي، حفظ التقدم، معالجة الشراء <span dir="ltr">EcoSort Pro</span>)، وموافقتك الصريحة (الإعلانات وإدارة الموافقة عبر <span dir="ltr">Google UMP</span>)، والمصلحة المشروعة (أمان التطبيق، منع التلاعب بالدعوات، وتحسين دقة تصنيف الباركود).</li>
-        <li><strong>مدة الاحتفاظ:</strong> تبقى بيانات الملف الشخصي وسجل النقاط والدعوات محفوظة طوال فترة نشاط حسابك، وتُحذف نهائياً عند طلبك حذف الحساب من داخل التطبيق أو عبر صفحة الحذف المخصصة. أما مساهمات تصحيح الباركود (رقم الباركود وفئة النفايات فقط بدون بيانات شخصية) فقد تبقى لخدمة قاعدة المعرفة العامة، في حين تطبق خدمات <span dir="ltr">Google</span> فترات الاحتفاظ المنصوص عليها في سياساتها الرسمية.</li>
-      </ul>
-
-      <h2>3. خدمات الأطراف الثالثة والإعلانات وإدارة الموافقة</h2>
-      <p>يستخدم التطبيق خدمات رسمية تخضع لسياسات الخصوصية الخاصة بها:</p>
-      <ul>
-        <li><strong>تخزين البيانات عبر <span dir="ltr">Firebase Firestore &amp; Authentication</span>:</strong> لإدارة الحساب وتخزين النقاط ولوحة المتصدرين والدعوات بأمان.</li>
-        <li><strong>الإعلانات وخدمات <span dir="ltr">Google AdMob</span>:</strong> قد يعرض التطبيق في النسخة المجانية إعلان بانر، وإعلانات بينية في نقاط انتقال طبيعية بعد إغلاق نتائج المسح، وإعلانات فيديو اختيارية بمكافأة (<span dir="ltr">Rewarded Ads</span>) لمضاعفة النقاط برغبة المستخدم. تُزال إعلانات البانر والإعلانات البينية عند الترقية إلى <span dir="ltr">EcoSort Pro</span>.</li>
-        <li><strong>إدارة الموافقة الأوروبية عبر <span dir="ltr">Google UMP / GDPR</span>:</strong> بالنسبة للمقيمين في إيطاليا والمنطقة الاقتصادية الأوروبية، تظهر نافذة موافقة رسمية قبل تحميل الإعلانات. يمكنك تعديل أو سحب موافقتك في أي وقت من داخل التطبيق عبر خيار: <strong>الملف الشخصي ← إعدادات الخصوصية والإعلانات</strong>.</li>
-        <li><strong>عمليات الشراء عبر <span dir="ltr">Google Play Billing</span>:</strong> تتم معالجة شراء نسخة <span dir="ltr">EcoSort Pro</span> لمرة واحدة حصرياً وبأمان عبر متجر <span dir="ltr">Google Play</span> دون وصولنا إلى بيانات بطاقتك البنكية.</li>
-      </ul>
-
-      <h2>4. روابط التسويق بالعمولة والمنتجات الموصى بها</h2>
+      <h2>4. مشاركة البيانات والأمان</h2>
       <p>
-        في حال عرض التطبيق توصيات اختيارية لمنتجات فرز النفايات المنزلية عبر روابط خارجية مثل <span dir="ltr">Amazon.it</span> (تُفتح دائماً في المتصفح الخارجي): بصفتنا شركاء لأمازون، قد نحصل على عمولة من عمليات الشراء المؤهلة دون أي تكلفة إضافية عليك.
+        لا نبيع بيانات المستخدمين ولا نشاركها مع معلنين أو وسطاء بيانات. تُنقل البيانات السحابية عبر اتصالات مشفّرة (HTTPS) وتُخزَّن لدى مزوّد البنية التحتية <strong>Google Firebase</strong> مع تطبيق قواعد أمان تحصر تعديل بيانات كل مستخدم في حسابه المجهول المعتمد.
+        يُرجى ملاحظة أن الاسم المعروض والنقاط قد تظهر لباقي المستخدمين المسجّلين داخل لوحة المتصدرين.
       </p>
 
-      <h2>5. حقوق المستخدم وحذف الحساب والبيانات</h2>
+      <h2>5. حذف الحساب والبيانات</h2>
       <p>
-        يسعدنا دائماً حل أي استفسار أو ملاحظة مباشرة عبر بريدنا الإلكتروني أولاً، كما تحتفظ بكامل حقوقك بموجب لائحة <span dir="ltr">GDPR</span> (الوصول إلى بياناتك، تصحيحها، حذفها، تقييد أو معارضة معالجتها، نقلها، وسحب موافقتك في أي وقت)، وبحقك في التوجه إلى سلطة حماية البيانات المختصة.
-      </p>
-      <p>
-        يمكنك حذف حسابك وجميع بياناتك نهائياً في أي وقت من داخل التطبيق عبر الانتقال إلى (<strong>الملف الشخصي ← حذف الحساب والبيانات نهائياً</strong>)، أو عبر <a href="https://youssefdevapps-bot.github.io/ecosort-legal/delete-account.html">صفحة طلب حذف الحساب على الويب</a>.
+        يمكنك حذف حسابك وبياناتك المرتبطة به في أي وقت مباشرة من داخل التطبيق عبر قسم
+        <strong>الملف الشخصي &larr; حذف الحساب</strong>، أو بالاطلاع على خطوات الحذف عبر الصفحة التالية:
+        <br />
+        <a href="https://youssefdevapps-bot.github.io/ecosort-legal/delete-account.html">https://youssefdevapps-bot.github.io/ecosort-legal/delete-account.html</a>
       </p>
 
-      <h2>6. التحديثات والتواصل معنا</h2>
+      <h2>6. الأطفال</h2>
       <p>
-        قد نُحدّث هذه السياسة عند إضافة ميزات أو خدمات جديدة، ويُعرض تاريخ آخر تحديث أعلى الصفحة. لأي استفسار أو طلب يتعلق بالخصوصية، راسلنا عبر البريد الإلكتروني:
+        تطبيق EcoSort غير موجّه للأطفال دون سن 13 عاماً، ولا نجمع عن قصد أي بيانات شخصية من الأطفال.
       </p>
-      <p><a href="mailto:youssef.italia.business@gmail.com" dir="ltr">youssef.italia.business@gmail.com</a></p>
-    </div>
+
+      <h2>7. التحديثات المستقبلية للسياسة</h2>
+      <p>
+        إذا تمت إضافة ميزات جديدة في إصدارات مستقبلية تتطلب جمع بيانات إضافية أو تفعيل خدمات خارجية جديدة، فسيتم تحديث هذه السياسة ونشرها قبل تفعيل تلك الميزات.
+      </p>
+
+      <h2>8. التواصل</h2>
+      <p>
+        لأي استفسار أو طلب متعلق بالخصوصية أو البيانات، يمكنك التواصل معنا عبر البريد الإلكتروني الرسمي:<br />
+        <a href="mailto:youssef.italia.business@gmail.com">youssef.italia.business@gmail.com</a>
+      </p>
+    </section>
 
     <hr />
 
-    <!-- ==================== ITALIAN SECTION ==================== -->
-    <div id="italiano" class="ltr">
-      <div class="top-bar">
-        <span class="badge">EcoSort — EcoYoussef Technology &amp; Ecology</span>
-        <a class="lang-btn" href="#arabic" dir="rtl">النسخة العربية ↑</a>
-      </div>
-
-      <h1>Informativa sulla Privacy</h1>
-      <p class="meta">Ultimo aggiornamento: 17 Dicembre 2026</p>
-
-      <p>
-        La presente informativa descrive come l'applicazione <strong>EcoSort</strong>, sviluppata da <strong>EcoYoussef</strong> e rivolta agli utenti in Italia e nell'Unione Europea, raccoglie, utilizza e protegge i dati personali.
+    <!-- Italian Section -->
+    <section class="lang-it">
+      <div class="badge">Versione attuale (v1.0) completamente gratuita — senza pubblicità e senza pagamenti</div>
+      <h1>Informativa sulla Privacy di EcoSort</h1>
+      <p class="meta">
+        <strong>Sviluppatore / Brand:</strong> EcoYoussef &nbsp;|&nbsp;
+        <strong>Package ID:</strong> <code>com.boubagra.ecosort</code><br />
+        <strong>Ultimo aggiornamento:</strong> 19 dicembre 2026
       </p>
 
-      <div class="info-box">
-        <p><strong>Titolare del trattamento:</strong> Youssef Boubagra — San Paolo Bel Sito (Napoli), Italia (EcoYoussef)</p>
-        <p><strong>Email ufficiale per la privacy e il supporto:</strong> <a href="mailto:youssef.italia.business@gmail.com">youssef.italia.business@gmail.com</a></p>
-      </div>
+      <p>
+        <strong>EcoSort</strong> è un'applicazione di supporto per la raccolta differenziata domestica in Italia.
+        Ci impegniamo a rispettare la tua privacy e a spiegare in modo trasparente quali dati vengono trattati.
+      </p>
 
-      <h2>1. Dati raccolti e finalità di utilizzo</h2>
+      <h2>1. Gratuità e assenza di annunci o acquisti</h2>
+      <p>
+        La versione attuale <strong>(v1.0)</strong> è <strong>totalmente gratuita</strong>: non contiene pubblicità
+        (nessun servizio Google AdMob o reti pubblicitarie di terze parti) e non prevede acquisti in-app né pagamenti.
+      </p>
+
+      <h2>2. Fotocamera e scanner (codici a barre / OCR)</h2>
+      <p>
+        L'accesso alla fotocamera viene utilizzato esclusivamente quando apri lo scanner per leggere codici a barre
+        o testi sulle confezioni. L'elaborazione avviene localmente sul dispositivo; l'app non scatta foto personali,
+        non salva immagini della fotocamera e non le invia ai nostri server.
+      </p>
+
+      <h2>3. Funzionamento offline e servizi cloud (Google Firebase)</h2>
+      <p>
+        Le funzioni principali di ricerca e consultazione funzionano offline. Quando il dispositivo è connesso a Internet,
+        l'app utilizza <strong>Google Firebase</strong> per le seguenti funzionalità community:
+      </p>
       <ul>
-        <li><strong>Profilo e progressi:</strong> Nome visualizzato, punti Eco, titoli/elementi di personalizzazione e registro degli inviti idonei salvati su Firebase Firestore per la classifica e i progressi.</li>
-        <li><strong>Fotocamera e scansione:</strong> La fotocamera viene utilizzata esclusivamente in locale sul dispositivo tramite Google ML Kit per scansionare codici a barre e simboli di riciclo CONAI. Nessuna foto o video personale viene salvato o inviato ai nostri server.</li>
-        <li><strong>Correzioni codici a barre:</strong> Quando l'utente segnala una correzione, vengono salvati esclusivamente il codice a barre e la categoria di raccolta corretta, senza dati personali.</li>
-        <li><strong>Identificatori tecnici e pubblicitari:</strong> Dati tecnici di base o identificatori pubblicitari possono essere trattati dai servizi Google in base alle preferenze di consenso espresse dall'utente.</li>
-        <li><strong>Pubblico di destinazione:</strong> L'app non è destinata ai minori di 13 anni e non raccogliamo consapevolmente dati personali di minori.</li>
+        <li><strong>Firebase Anonymous Authentication:</strong> accesso anonimo automatico in background per assegnare un identificatore tecnico univoco (<code>UID</code>) senza richiedere email, password o numero di telefono.</li>
+        <li><strong>Cloud Firestore:</strong> salvataggio dei dati necessari alla classifica e alle funzioni dell'app: identificatore <code>UID</code>, nome visualizzato o username (facoltativo), eventuale comune inserito, punti e monete virtuali in-app (senza valore monetario reale), conteggio scansioni, serie giornaliera, oggetti virtuali sbloccati/equipaggiati con i punti dell'app, codici invito, conteggio referral idonei e data di creazione.</li>
+        <li><strong>Correzioni codici a barre della community:</strong> quando invii una correzione o un voto, vengono salvati codice a barre, nome del prodotto, categoria di riciclo, conteggio voti e data di aggiornamento.</li>
       </ul>
 
-      <h2>2. Base giuridica e conservazione dei dati</h2>
-      <ul>
-        <li><strong>Base giuridica:</strong> Esecuzione del servizio richiesto (profilo, classifica, acquisto EcoSort Pro), consenso esplicito dell'utente (annunci gestiti tramite Google UMP) e legittimo interesse (sicurezza, prevenzione abusi sugli inviti e miglioramento del database codici a barre).</li>
-        <li><strong>Periodo di conservazione:</strong> I dati del profilo, dei punti e degli inviti vengono conservati finché l'account resta attivo e vengono eliminati definitivamente su richiesta dell'utente tramite l'app o la pagina web dedicata. Le correzioni dei codici a barre (solo codice e categoria, anonime) possono rimanere nel database informativo. I servizi Google applicano i periodi di conservazione previsti nelle rispettive informative ufficiali.</li>
-      </ul>
-
-      <h2>3. Servizi di terze parti, annunci e consenso GDPR</h2>
-      <p>L'app utilizza servizi ufficiali regolati dalle rispettive informative sulla privacy:</p>
-      <ul>
-        <li><strong>Archiviazione dati con Firebase Firestore &amp; Authentication:</strong> Gestione sicura dell'account, punti, classifica e inviti.</li>
-        <li><strong>Annunci e servizi Google AdMob:</strong> Nella versione gratuita l'app può mostrare banner, annunci interstitial in transizioni naturali dopo la chiusura dei risultati di scansione e annunci video con premio facoltativi (Rewarded Ads) su scelta dell'utente. I banner e gli interstitial vengono rimossi con EcoSort Pro.</li>
-        <li><strong>Gestione del consenso Google UMP / GDPR:</strong> Per gli utenti in Italia e nello SEE viene mostrato un modulo di consenso ufficiale prima del caricamento degli annunci. È possibile modificare o revocare il consenso in qualsiasi momento dentro l'app da: <strong>Profilo → Preferenze privacy e annunci</strong>.</li>
-        <li><strong>Acquisti tramite Google Play Billing:</strong> L'acquisto unico di EcoSort Pro è gestito esclusivamente e in sicurezza tramite Google Play senza alcun accesso ai dati della carta di pagamento.</li>
-      </ul>
-
-      <h2>4. Link di affiliazione e prodotti consigliati</h2>
+      <h2>4. Condivisione dei dati e sicurezza</h2>
       <p>
-        Qualora l'app mostri raccomandazioni facoltative di prodotti per la raccolta differenziata tramite link esterni come Amazon.it (sempre aperti nel browser esterno): in qualità di Affiliato Amazon, ricevo un guadagno dagli acquisti idonei senza costi aggiuntivi per te.
+        Non vendiamo dati personali e non li condividiamo con inserzionisti o broker di dati.
+        I dati cloud vengono trasmessi tramite connessioni crittografate (HTTPS) e archiviati su <strong>Google Firebase</strong>
+        con regole di sicurezza che limitano le modifiche ai soli documenti appartenenti al proprio <code>UID</code> anonimo.
+        Il nome visualizzato e il punteggio possono essere visibili agli altri utenti nella classifica in-app.
       </p>
 
-      <h2>5. Diritti dell'utente ed eliminazione dell'account</h2>
+      <h2>5. Eliminazione dell'account e dei dati</h2>
       <p>
-        Siamo sempre disponibili a chiarire qualsiasi dubbio direttamente via email; in ogni caso restano garantiti tutti i tuoi diritti previsti dal GDPR (accesso, rettifica, cancellazione, limitazione, opposizione, portabilità e revoca del consenso in qualsiasi momento), incluso il diritto di proporre reclamo all'autorità di controllo competente.
-      </p>
-      <p>
-        Puoi eliminare definitivamente il tuo account e tutti i dati associati in qualsiasi momento dall'app (<strong>Profilo → Elimina account e dati definitivamente</strong>) oppure tramite la <a href="https://youssefdevapps-bot.github.io/ecosort-legal/delete-account.html">pagina web di eliminazione account</a>.
+        Puoi eliminare il tuo account e i relativi dati in qualsiasi momento direttamente dall'app in
+        <strong>Profilo &rarr; Elimina account</strong>, oppure seguire le istruzioni alla pagina dedicata:
+        <br />
+        <a href="https://youssefdevapps-bot.github.io/ecosort-legal/delete-account.html">https://youssefdevapps-bot.github.io/ecosort-legal/delete-account.html</a>
       </p>
 
-      <h2>6. Aggiornamenti e contatti</h2>
+      <h2>6. Minori</h2>
       <p>
-        La presente informativa può essere aggiornata in caso di nuove funzionalità o modifiche normative, riportando la data dell'ultimo aggiornamento in alto. Per qualsiasi richiesta sulla privacy:
+        EcoSort non è rivolto a bambini di età inferiore a 13 anni e non raccoglie intenzionalmente dati personali di minori.
       </p>
-      <p><a href="mailto:youssef.italia.business@gmail.com">youssef.italia.business@gmail.com</a></p>
-    </div>
 
-    <div class="footer ltr">
-      &copy; 2026 EcoYoussef — EcoSort. Tutti i diritti riservati.
-    </div>
-  </div>
+      <h2>7. Aggiornamenti futuri</h2>
+      <p>
+        Qualora versioni future introducessero nuove funzionalità che richiedono servizi esterni o trattamenti aggiuntivi,
+        questa informativa verrà aggiornata preventivamente prima dell'attivazione.
+      </p>
+
+      <h2>8. Contatti</h2>
+      <p>
+        Per qualsiasi domanda o richiesta relativa alla privacy o ai dati, contattaci via email:<br />
+        <a href="mailto:youssef.italia.business@gmail.com">youssef.italia.business@gmail.com</a>
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 EcoYoussef &mdash; EcoSort
+    </footer>
+  </main>
 </body>
 </html>
